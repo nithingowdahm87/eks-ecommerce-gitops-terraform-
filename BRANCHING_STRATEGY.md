@@ -1,6 +1,6 @@
 # Branching Strategy & GitOps Workflow
 
-This document explains the advanced branching strategy and GitOps workflow implemented in this retail store sample application.
+This document explains the advanced branching strategy and GitOps workflow implemented in this nithin-multidb-shop application.
 
 ## 📋 Table of Contents
 

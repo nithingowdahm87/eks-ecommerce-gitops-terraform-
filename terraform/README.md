@@ -1,6 +1,6 @@
-# Retail Store Terraform Infrastructure
+# nithin-multidb-shop Terraform Infrastructure
 
-This directory contains the Terraform configuration for deploying the retail store application infrastructure on AWS EKS.
+This directory contains the Terraform configuration for deploying the nithin-multidb-shop application infrastructure on AWS EKS.
 
 ## 📁 File Structure
 
@@ -108,7 +108,7 @@ kubectl port-forward svc/argocd-server -n argocd 8080:443
 - **ArgoCD** for GitOps deployment
 
 ### Applications (via ArgoCD)
-- Retail Store microservices (UI, Catalog, Cart, Orders, Checkout)
+- nithin-multidb-shop microservices (UI, Catalog, Cart, Orders, Checkout)
 
 ## 🔧 Customization
 

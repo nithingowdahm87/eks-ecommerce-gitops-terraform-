@@ -1,7 +1,7 @@
 apiVersion: v2
 name: nithin-multidb-catalog-chart
 description: >-
-  A Helm chart for the AWS retail store containers sample application catalog
+  A Helm chart for the AWS nithin-multidb-shop containers sample application catalog
   service
 type: application
 version: 1.2.2

@@ -1,4 +1,4 @@
-# Retail Store Sample App - GitOps with Amazon EKS Auto Mode
+# NITHIN — Multi-DB Microservices E-Commerce on AWS EKS with GitOps
 
 ![Banner](./docs/images/banner.png)
 
@@ -17,7 +17,7 @@
   </strong>
 </div>
 
-This is a sample application designed to illustrate various concepts related to containers on AWS. It presents a sample retail store application including a product catalog, shopping cart and checkout, deployed using modern DevOps practices including GitOps and Infrastructure as Code.
+This is a sample application designed to illustrate various concepts related to containers on AWS. It presents a sample nithin-multidb-shop application including a product catalog, shopping cart and checkout, deployed using modern DevOps practices including GitOps and Infrastructure as Code.
 
 ## Table of Contents
 
@@ -37,7 +37,7 @@ This is a sample application designed to illustrate various concepts related to 
 
 ## Overview
 
-The Retail Store Sample App demonstrates a modern microservices architecture deployed on AWS EKS using GitOps principles. The application consists of multiple services that work together to provide a complete retail store experience:
+The nithin-multidb-shop App demonstrates a modern microservices architecture deployed on AWS EKS using GitOps principles. The application consists of multiple services that work together to provide a complete nithin-multidb-shop experience:
 
 ![Application Architecture Diagram](./docs/images/application-architecture.png)
 
@@ -82,7 +82,7 @@ The application has been deliberately over-engineered to generate multiple de-co
 2. **Configure AWS**: `aws configure` with appropriate credentials
 3. **Clone Repository**: `git clone https://github.com/nithingowdahm87/nithin-multidb-shop-eks.git`
 4. **Deploy Infrastructure**: Run Terraform in two phases (see [Getting Started](#getting-started))
-5. **Access Application**: Get load balancer URL and browse the retail store
+5. **Access Application**: Get load balancer URL and browse the nithin-multidb-shop
 
 **Need advanced GitOps workflow?** See [BRANCHING_STRATEGY.md](./BRANCHING_STRATEGY.md) for automated CI/CD setup.
 

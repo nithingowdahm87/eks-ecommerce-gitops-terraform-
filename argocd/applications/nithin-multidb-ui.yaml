@@ -10,7 +10,7 @@ metadata:
 spec:
   project: nithin-multidb-shop
   source:
-    repoURL: https://github.com/nithingowdahm87/nithin-multidb-shop-eks
+    repoURL: https://github.com/nithingowdahm87/eks-ecommerce-gitops-terraform-
     targetRevision: main
     path: src/ui/chart
     helm:

@@ -4,10 +4,10 @@ metadata:
   name: nithin-multidb-shop
   namespace: argocd
 spec:
-  description: Retail Store Sample Application
+  description: nithin-multidb-shop Sample Application
   
   sourceRepos:
-    - 'https://github.com/nithingowdahm87/nithin-multidb-shop-eks'
+    - 'https://github.com/nithingowdahm87/eks-ecommerce-gitops-terraform-'
   
   destinations:
     - namespace: nithin-multidb-shop
