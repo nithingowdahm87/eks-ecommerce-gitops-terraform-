@@ -1,0 +1,26 @@
+apiVersion: v2
+name: nithin-multidb-chart
+description: A Helm chart for the AWS retail store containers sample application
+type: application
+version: 1.2.2
+dependencies:
+  - name: nithin-multidb-cart-chart
+    alias: cart
+    version: 1.2.2
+    repository: file://../../cart/chart
+  - name: nithin-multidb-catalog-chart
+    alias: catalog
+    version: 1.2.2
+    repository: file://../../catalog/chart
+  - name: nithin-multidb-checkout-chart
+    alias: checkout
+    version: 1.2.2
+    repository: file://../../checkout/chart
+  - name: nithin-multidb-orders-chart
+    alias: orders
+    version: 1.2.2
+    repository: file://../../orders/chart
+  - name: nithin-multidb-ui-chart
+    alias: ui
+    version: 1.2.2
+    repository: file://../../ui/chart

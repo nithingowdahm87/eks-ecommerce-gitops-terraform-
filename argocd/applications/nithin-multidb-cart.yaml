@@ -1,0 +1,28 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: nithin-multidb-cart
+  namespace: argocd
+  labels:
+    app.kubernetes.io/managed-by: argocd
+    project: nithin-multidb-shop
+    owner: NITHIN
+spec:
+  project: nithin-multidb-shop
+  source:
+    repoURL: https://github.com/nithingowdahm87/nithin-multidb-shop-eks
+    targetRevision: main
+    path: src/cart/chart
+    helm:
+      valueFiles:
+        - values.yaml
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: nithin-multidb-shop
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
+      - ServerSideApply=true
